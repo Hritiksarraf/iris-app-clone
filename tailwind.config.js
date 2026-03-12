@@ -4,7 +4,14 @@ module.exports = {
 
   presets: [require('nativewind/preset')],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        'inter': ['Inter_Regular'],
+        'inter-semibold': ['Inter_SemiBold'],
+        'inter-bold': ['Inter_Bold'],
+        'inter-extrabold': ['Inter_ExtraBold'], // <-- This is the magic one!
+      },
+    },
   },
   plugins: [],
 };
